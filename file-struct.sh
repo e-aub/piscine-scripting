@@ -11,5 +11,5 @@ touch 4/text2.txt
 
 
 
-cd .. && tar -cf file-struct.tar struct && rm -rf struct
+cd .. && tar -cf file-struct.tar -C struct . && rm -rf struct
 exit 0
