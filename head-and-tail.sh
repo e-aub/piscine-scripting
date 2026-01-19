@@ -1,2 +1,9 @@
 #!/bin/bash
-ls | tee >(head -1)  >(tail -1) > /dev/null
+# curl -s https://assets.01-edu.org/devops-branch/HeadTail.txt | tee >(tail -n 1) >(head -n 1) > /dev/null
+
+
+tmp=$(mktemp)
+curl -s https://assets.01-edu.org/devops-branch/HeadTail.txt > $tmp;
+head -n 1 $tmp && tail -n 1 $tmp;
+
+rm $tmp
