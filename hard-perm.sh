@@ -1,4 +1,8 @@
 #!/bin/bash
+
+mkdir 0 3 A
+touch 1 2 4 5 6 7 8 9
+
 chmod 401 0
 chmod 201 A
 chmod 102 1
