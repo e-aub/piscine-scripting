@@ -1,2 +1,2 @@
 #!/bin/bash
-ls -tmF
+ls -tmp | tr -d " "
