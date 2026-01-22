@@ -9,4 +9,4 @@ echo $MY_MESSAGE
 echo $MY_NUM
 echo $MY_PI
 
-echo $MY_ARR | sed 's/ / ,/g'
+echo "${MY_ARR[*]}" | sed 's/ /, /g'
