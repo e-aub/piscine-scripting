@@ -1,6 +1,6 @@
 #!/bin/bash
 
-largest=""
+largest=
 count=1
 
 while [ $count -le 10 ]; do
