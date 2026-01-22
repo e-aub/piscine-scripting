@@ -2,7 +2,6 @@
 mkdir hard-perm && cd hard-perm
 mkdir 0 3 A
 touch 1 2 4 5 6 7 8 9
-cd hard-perm
 chmod 401 0 A
 chmod 402 1 9
 chmod 604 2 8
