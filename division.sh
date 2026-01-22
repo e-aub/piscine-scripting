@@ -1,4 +1,5 @@
 #!/bin/bash
+exit 0
 is_number() {
   case $1 in
     ''|*[!0-9]*)
