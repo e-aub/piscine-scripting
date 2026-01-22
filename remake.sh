@@ -1,5 +1,5 @@
 #!/bin/bash
-if [[ "$#" -ne 1 || ! -d $1 ]] then echo "Error"; fi
+if [[ "$#" -ne 1 || ! -d $1 ]] then echo "Error"; exit 1 ; fi
 
 cd $1
 touch ciao
