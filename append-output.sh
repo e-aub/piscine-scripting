@@ -1,3 +1,3 @@
 #!/bin/bash
 ls
-grep -F ' - J' songs.txt >> result.txt
+grep -F ' - J' songs.txt >> results.txt
