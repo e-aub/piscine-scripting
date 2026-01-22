@@ -1,7 +1,13 @@
 #!/bin/bash
 is_number() {
-  [ "$1" -eq "$1" ] 2>/dev/null
+  case $1 in
+    ''|*[!0-9]*)
+      return 1 ;;
+    *)
+      return 0 ;;
+  esac
 }
+
 
 if [ "$#" -ne 2 ]; then
   echo "Error: two numbers must be provided"
