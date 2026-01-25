@@ -7,7 +7,7 @@ if [[ "$#" -eq 1 && $1 =~ $number_regex ]]  && (( $1 >= 1 && $1 <= 100)); then
 		echo "Enter your guess ($i tries left):"
 		read guess
 
-		if [[ "$guess" =~ $number_regex ]] ; then
+		if [[ "$guess" =~ $number_regex ]] && (( $guess >= 1 && $guess <= 100)) ; then
 			if [[ $guess -eq $to_guess ]] ; then
 				echo "Congratulations, you found the number in $(( 5 - i + 1 )) moves!"
 				exit 0
