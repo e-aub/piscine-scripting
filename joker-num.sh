@@ -1,5 +1,5 @@
 #!/bin/bash
-number_regex='^[0-9]+(\.[0-9]+)?$'
+number_regex='^[0-9]+$'
 
 if [[ "$#" -eq 1 && $1 =~ $number_regex ]]  && (( $1 >= 1 && $1 <= 100)); then
 	to_guess=$1
