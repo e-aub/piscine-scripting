@@ -11,9 +11,9 @@ if [[ "$#" -eq 1 && $1 =~ $number_regex ]]  && (( $1 >= 1 && $1 <= 100)); then
 			if [[ $guess -eq $to_guess ]] ; then
 				echo "Congratulations, you found the number in $(( 5 - i + 1 )) moves!"
 				exit 0
-			elif [[ $guess -gt $to_guess && $i -ne 1 ]] ; then
+			elif [[ $guess -gt $to_guess ]] ; then
 				echo "Go down"
-			elif [[ $guess -lt $to_guess && $i -ne 1 ]] ; then
+			elif [[ $guess -lt $to_guess ]] ; then
 				echo "Go up"
 			fi
 		else
