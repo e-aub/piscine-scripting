@@ -2,7 +2,7 @@ def clean_list(list):
     if not list:
         return list
 
-    if 'milk' not in list:
+    if not any(item.strip().lower() == 'milk' for item in list):
         list.append('milk')
 
     for i in range(len(list)):
