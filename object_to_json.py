@@ -5,6 +5,8 @@ class User:
     email = "something@mail.com"
 
 def create_new_user(dic):
+    if isinstance(dic, str):
+        dic = json.loads(dic)
     user=User()
     if dic.get("username"):
         user.username = dic.get("username")
